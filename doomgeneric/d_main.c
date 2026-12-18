@@ -763,7 +763,7 @@ void D_IdentifyVersion(void)
         {
             // Ultimate Doom
 
-            gamemode = retail;
+            gamemode = shareware;
         } 
         else if (W_CheckNumForName("E3M1") > 0)
         {
