@@ -43,9 +43,10 @@ int main(int argc, char **argv)
 
 # sound
 Sound is much harder to implement! If you need sound, take a look at SDL port. It fully supports sound and music! Where to start? Define FEATURE_SOUND, assign DG_sound_module and DG_music_module.
+**The ComputiOS Port is setup for sound and music!**
 
 # platforms
-Ported platforms include Windows, X11, SDL, emscripten. Just look at (doomgeneric_win.c, doomgeneric_xlib.c, doomgeneric_sdl.c).
+Ported platforms include Windows, X11, SDL, emscripten, ComputiOS. Just look at (doomgeneric_win.c, doomgeneric_xlib.c, doomgeneric_sdl.c, doomgeneric_computios.cpp).
 Makefiles provided for each platform.
 
 ## emscripten
@@ -65,3 +66,6 @@ emscripten port is based on SDL port, so it supports sound and music! For music,
 
 ## SDL
 ![SDL](screenshots/sdl.png)
+
+## ComputiOS
+<img width="330" height="224" alt="Screenshot 2026-12-16 192847" src="https://github.com/user-attachments/assets/e2428661-4a25-47b3-b2d6-19c8dbd5206d" />
